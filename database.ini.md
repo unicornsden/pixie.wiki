@@ -1,0 +1,8 @@
+The database.ini should look like this:
+
+[postgresql]
+host=127.0.0.1
+port=5432
+user=user
+password=password
+database=databasename
